@@ -9,12 +9,12 @@ cppcheclipse is an Eclipse plugin, which can be installed over the update mechan
 
 ### Manually add Eclipse Update Site
 
-    * Click on Help->Install New Software...
-    * Add the new Update Site `https://files.cppchecksolutions.com/cppcheclipse`
-    * Uncheck "Group items by category"
-    * Select cppcheclipse and click on "Next"
-    * Follow the installation wizard, until installation is complete
-    * Restart Eclipse
+   * Click on `Help->Install New Software...`
+   * Add the new Update Site `https://files.cppchecksolutions.com/cppcheclipse`
+   * Uncheck `Group items by category`
+   * Select cppcheclipse and click on `Next`
+   * Follow the installation wizard, until installation is complete
+   * Restart Eclipse
 
 ### Configuration
 
